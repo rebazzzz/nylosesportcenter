@@ -25,8 +25,12 @@
 }
 
 .hero-content {
-  min-height: calc(100vh - 88px);
-  padding: 7rem 0 4.5rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100svh - var(--sticky-nav-offset));
+  padding: clamp(0.75rem, 3vh, 2rem) 0;
   position: relative;
   text-align: center;
   z-index: 2;
@@ -38,9 +42,9 @@
 
 .hero h1 {
   color: #ffffff;
-  font-size: clamp(2.8rem, 7vw, 4.9rem);
+  font-size: clamp(2.4rem, 5.3vw, 4.5rem);
   line-height: 1.02;
-  margin: 0 auto 1rem;
+  margin: 0 auto 0.65rem;
   max-width: 880px;
   text-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
@@ -48,12 +52,24 @@
 .hero-copy {
   color: #eef5fb;
   font-size: 1.12rem;
-  margin: 0 auto 1rem;
+  margin: 0 auto 0.25rem;
   max-width: 700px;
 }
 
+.hero-badges {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  justify-content: center;
+}
+
+.hero-badges .price-badge {
+  margin: 0.45rem 0;
+}
+
 .hero-actions {
-  margin-top: 1rem;
+  margin-top: 0.55rem;
 }
 
 .intro-statement {

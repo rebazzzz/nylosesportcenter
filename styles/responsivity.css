@@ -123,8 +123,8 @@
   }
 
   .hero-content {
-    min-height: auto;
-    padding: 5.5rem 0 3rem;
+    min-height: calc(100svh - var(--sticky-nav-offset));
+    padding: clamp(0.75rem, 2vh, 1.5rem) 0;
   }
 
   .hero h1 {
@@ -248,7 +248,7 @@
   }
 
   .hero-content {
-    padding-top: 4.8rem;
+    padding-top: clamp(0.5rem, 1.5vh, 1rem);
   }
 
   .hero h1 {
