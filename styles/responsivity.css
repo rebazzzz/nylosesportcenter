@@ -25,6 +25,13 @@
 }
 
 @media (max-width: 1024px) {
+  .price-badge {
+    font-size: 0.88rem;
+    line-height: 1.25;
+    margin: 0.6rem 0;
+    padding: 0.38rem 0.75rem;
+  }
+
   .sports-grid,
   .club-extras-grid,
   .weekly-schedule-cards,
@@ -211,6 +218,11 @@
 
   .hero h1 {
     font-size: 2.3rem;
+  }
+
+  .price-badge {
+    font-size: 0.8rem;
+    padding: 0.32rem 0.62rem;
   }
 
   .page-title {
