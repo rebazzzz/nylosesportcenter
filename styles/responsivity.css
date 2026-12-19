@@ -26,6 +26,7 @@
 
 @media (max-width: 1024px) {
   .sports-grid,
+  .club-extras-grid,
   .weekly-schedule-cards,
   .landing-grid,
   .footer-content {
@@ -142,6 +143,7 @@
   }
 
   .sports-grid,
+  .club-extras-grid,
   .weekly-schedule-cards,
   .gallery-grid,
   .value-grid,

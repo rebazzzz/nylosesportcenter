@@ -108,3 +108,16 @@
 .landing-cta {
   text-align: center;
 }
+
+.training-note-section {
+  background: #f4f8fb;
+  padding: 1.25rem 0;
+}
+
+.training-note {
+  display: table;
+  line-height: 1.4;
+  margin: 0 auto;
+  max-width: 100%;
+  text-align: center;
+}

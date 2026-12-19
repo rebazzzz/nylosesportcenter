@@ -100,6 +100,12 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.club-extras-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .sport-card {
   background: #ffffff;
   border: 1px solid rgba(10, 60, 110, 0.08);
