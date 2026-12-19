@@ -71,7 +71,7 @@
                 <ul class="nav-links">
                     <li><a href="index.html" data-nav="index.html">Hem</a></li>
                     <li><a href="index.html#sports">Sporter</a></li>
-                    <li><a href="registration.html" data-nav="registration.html">Registrering</a></li>
+                    <li><a href="contact.html" data-nav="contact.html">Registrering</a></li>
                     <li><a href="index.html#schedule">Schema</a></li>
                     <li><a href="about.html" data-nav="about.html">Om oss</a></li>
                     <li><a href="contact.html" data-nav="contact.html">Kontakt</a></li>
@@ -100,7 +100,7 @@
                 <p class="hero-copy">Trygg träning i Angered för barn, ungdomar och vuxna som vill börja, utvecklas och känna sig hemma.</p>
                 <div class="price-badge">2 veckors prova-på och 600 kr per termin</div>
                 <div class="hero-actions">
-                    <a href="registration.html" class="btn btn-primary">Börja träna</a>
+                    <a href="contact.html" class="btn btn-primary">Börja träna</a>
                     <a href="#schedule" class="btn btn-secondary">Se schema</a>
                 </div>
             </div>
@@ -164,51 +164,17 @@
         <section class="schedule">
             <div class="container">
                 <p class="section-kicker">Schema</p>
-                <h2 class="section-heading" id="schedule">Veckans träningstider</h2>
-                <div class="filter-buttons">
+                <h2 class="section-heading" id="schedule">Veckans tr&#228;ningstider</h2>
+                <div class="filter-buttons" role="group" aria-label="Filtrera tr&#228;ningsschema">
                     <button class="filter-btn active" data-filter="all" type="button">Alla</button>
-                    <button class="filter-btn" data-filter="brottning-barn" type="button">Brottning 6-13 år</button>
-                    <button class="filter-btn" data-filter="brottning-vuxna" type="button">Brottning 14+</button>
-                    <button class="filter-btn" data-filter="girls-only-7-13" type="button">Girls Only 7-13 år</button>
-                    <button class="filter-btn" data-filter="girls-only-13" type="button">Girls Only 13+</button>
-                    <button class="filter-btn" data-filter="wresfit" type="button">Wresfit</button>
+                    <button class="filter-btn" data-filter="nyborjare" type="button">Nyb&#246;rjare</button>
+                    <button class="filter-btn" data-filter="mellangrupp" type="button">Mellangrupp</button>
+                    <button class="filter-btn" data-filter="vuxna" type="button">Vuxna</button>
+                    <button class="filter-btn" data-filter="girls-only" type="button">Girls Only</button>
                 </div>
                 <div class="schedule-container">
-                    <div class="schedule-summary">
-                        <p>Brottning tränar måndag, onsdag och söndag. Girls Only tränar tisdag och torsdag. Wresfit
-                            tränar fredag. Alla pass hålls i Angered på Bergsgårdsgärdet 89C.</p>
-                    </div>
-                    <div class="weekly-schedule-cards" id="weekly-schedule-cards">
-                        <div class="day-container" data-filters="brottning-barn brottning-vuxna">
-                            <h3 class="day-header">Måndag</h3>
-                            <div class="session-card brottning" data-filter="brottning-barn"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:00-19:00</div><div class="session-activity">Brottning</div><div class="session-level">6-13 år</div></div></div>
-                            <div class="session-card brottning" data-filter="brottning-vuxna"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">19:00-21:00</div><div class="session-activity">Brottning</div><div class="session-level">14+</div></div></div>
-                        </div>
-                        <div class="day-container" data-filters="girls-only-7-13 girls-only-13">
-                            <h3 class="day-header">Tisdag</h3>
-                            <div class="session-card girls-only" data-filter="girls-only-7-13"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">17:30-18:30</div><div class="session-activity">Girls Only</div><div class="session-level">7-13 år</div></div></div>
-                            <div class="session-card girls-only" data-filter="girls-only-13"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:30-19:45</div><div class="session-activity">Girls Only</div><div class="session-level">13+</div></div></div>
-                        </div>
-                        <div class="day-container" data-filters="brottning-barn brottning-vuxna">
-                            <h3 class="day-header">Onsdag</h3>
-                            <div class="session-card brottning" data-filter="brottning-barn"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:00-19:00</div><div class="session-activity">Brottning</div><div class="session-level">6-13 år</div></div></div>
-                            <div class="session-card brottning" data-filter="brottning-vuxna"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">19:00-21:00</div><div class="session-activity">Brottning</div><div class="session-level">14+</div></div></div>
-                        </div>
-                        <div class="day-container" data-filters="girls-only-7-13 girls-only-13">
-                            <h3 class="day-header">Torsdag</h3>
-                            <div class="session-card girls-only" data-filter="girls-only-7-13"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">17:30-18:30</div><div class="session-activity">Girls Only</div><div class="session-level">7-13 år</div></div></div>
-                            <div class="session-card girls-only" data-filter="girls-only-13"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:30-19:45</div><div class="session-activity">Girls Only</div><div class="session-level">13+</div></div></div>
-                        </div>
-                        <div class="day-container" data-filters="wresfit">
-                            <h3 class="day-header">Fredag</h3>
-                            <div class="session-card wresfit" data-filter="wresfit"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:00-20:00</div><div class="session-activity">Wresfit</div><div class="session-level">Alla åldrar</div></div></div>
-                        </div>
-                        <div class="day-container" data-filters="brottning-barn brottning-vuxna">
-                            <h3 class="day-header">Söndag</h3>
-                            <div class="session-card brottning" data-filter="brottning-barn"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">12:00-13:00</div><div class="session-activity">Brottning</div><div class="session-level">6-13 år</div></div></div>
-                            <div class="session-card brottning" data-filter="brottning-vuxna"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">13:00-14:00</div><div class="session-activity">Brottning</div><div class="session-level">14+</div></div></div>
-                        </div>
-                    </div>
+                    <div class="schedule-summary"><p>Alla pass h&#229;lls i Angered p&#229; Bergsg&#229;rdsg&#228;rdet 89C.</p></div>
+                    <div class="weekly-schedule-cards" id="weekly-schedule-cards"><div class="day-container"><h3 class="day-header">M&#229;ndag</h3><div class="session-card brottning" data-filter="nyborjare"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">17:30-18:30</div><div class="session-activity">Brottning - Nyb&#246;rjare</div><div class="session-level">6-13 &#229;r</div></div></div><div class="session-card brottning" data-filter="mellangrupp"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:30-19:30</div><div class="session-activity">Brottning - Mellangrupp</div><div class="session-level">6-13 &#229;r</div></div></div><div class="session-card brottning" data-filter="vuxna"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">19:30-21:00</div><div class="session-activity">Brottning - Vuxna</div><div class="session-level">14+</div></div></div><div class="session-card wresfit"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">21:00-22:00</div><div class="session-activity">Fritr&#228;ning / Wresfit</div></div></div></div><div class="day-container"><h3 class="day-header">Tisdag</h3><div class="session-card girls-only" data-filter="girls-only"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">17:30-18:30</div><div class="session-activity">Girls Only</div><div class="session-level">6-13 &#229;r</div></div></div></div><div class="day-container"><h3 class="day-header">Onsdag</h3><div class="session-card brottning" data-filter="nyborjare"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">17:30-18:30</div><div class="session-activity">Brottning - Nyb&#246;rjare</div><div class="session-level">6-13 &#229;r</div></div></div><div class="session-card brottning" data-filter="mellangrupp"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:30-19:30</div><div class="session-activity">Brottning - Mellangrupp</div><div class="session-level">6-13 &#229;r</div></div></div><div class="session-card brottning" data-filter="vuxna"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">19:30-21:00</div><div class="session-activity">Brottning - Vuxna</div><div class="session-level">14+</div></div></div><div class="session-card wresfit"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">21:00-22:00</div><div class="session-activity">Fritr&#228;ning / Wresfit</div></div></div></div><div class="day-container"><h3 class="day-header">Torsdag</h3><div class="session-card girls-only" data-filter="girls-only"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:30-19:45</div><div class="session-activity">Girls Only</div><div class="session-level">14+</div></div></div></div><div class="day-container"><h3 class="day-header">Fredag</h3><div class="session-card brottning" data-filter="vuxna"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">18:00-19:00</div><div class="session-activity">Brottning - Vuxna</div><div class="session-level">14+</div></div></div><div class="session-card wresfit"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">19:00-22:00</div><div class="session-activity">Wresfit</div></div></div><div class="session-card wresfit"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">21:00-22:00</div><div class="session-activity">Fritr&#228;ning / Wresfit</div></div></div></div><div class="day-container"><h3 class="day-header">S&#246;ndag</h3><div class="session-card brottning" data-filter="nyborjare"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">12:00-13:00</div><div class="session-activity">Brottning - Nyb&#246;rjare</div><div class="session-level">6-13 &#229;r</div></div></div><div class="session-card brottning" data-filter="mellangrupp"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">13:00-14:00</div><div class="session-activity">Brottning - Mellangrupp</div><div class="session-level">6-13 &#229;r</div></div></div><div class="session-card wresfit"><div class="session-icon" aria-hidden="true"></div><div class="session-content"><div class="session-time">14:00-16:00</div><div class="session-activity">Wresfit</div></div></div></div></div>
                 </div>
             </div>
         </section>
@@ -242,7 +208,7 @@
                     grupp som passar dig bäst.</p>
                 <div class="price-badge">2 veckors prova-på och 600 kr per termin</div>
                 <div>
-                    <a href="registration.html" class="btn btn-primary">Skicka anmälan</a>
+                    <a href="contact.html" class="btn btn-primary">Skicka anmälan</a>
                     <a href="contact.html" class="btn btn-secondary">Kontakt</a>
                 </div>
             </div>

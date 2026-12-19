@@ -11,23 +11,18 @@ const htmlFiles = fs
   .readdirSync(".")
   .filter((file) => file.endsWith(".html"));
 const jsFilesToMinify = [
-  "admin-dashboard.js",
-  "admin.js",
   "components.js",
   "contact.js",
   "generated-media.js",
-  "registration.js",
   "scripts.js",
 ];
 const cssFilesToMinify = [
   "about.css",
-  "admin.css",
   "base.css",
   "contact.css",
   "gg.css",
   "index.css",
   "landing.css",
-  "registration.css",
   "responsivity.css",
 ];
 const imageExtensions = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif"]);
@@ -91,7 +86,6 @@ function generateSitemap() {
     { loc: "https://rebazzzz.github.io/nylosesportcenter/", priority: "1.0", changefreq: "weekly" },
     { loc: "https://rebazzzz.github.io/nylosesportcenter/about.html", priority: "0.8", changefreq: "monthly" },
     { loc: "https://rebazzzz.github.io/nylosesportcenter/contact.html", priority: "0.8", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/registration.html", priority: "0.8", changefreq: "monthly" },
     { loc: "https://rebazzzz.github.io/nylosesportcenter/brottning-goteborg.html", priority: "0.85", changefreq: "monthly" },
     { loc: "https://rebazzzz.github.io/nylosesportcenter/brottning-barn-goteborg.html", priority: "0.84", changefreq: "monthly" },
     { loc: "https://rebazzzz.github.io/nylosesportcenter/brottning-vuxna-goteborg.html", priority: "0.84", changefreq: "monthly" },

@@ -106,8 +106,8 @@ function initializeScheduleFilters() {
       let hasVisibleSession = false;
 
       day.querySelectorAll(".session-card").forEach((session) => {
-        const shouldShow =
-          filter === "all" || session.dataset.filter === filter;
+        const category = session.dataset.filter;
+        const shouldShow = !category || filter === "all" || category === filter;
 
         session.hidden = !shouldShow;
         session.style.display = shouldShow ? "" : "none";

@@ -1,83 +1,18 @@
-# Nylose SportCenter
+# Nylöse SportCenter
 
-Full-stack club site with a public frontend, admin dashboard, SQLite-backed API, and member registration.
+Static information website for Nylöse SportCenter. The site uses plain HTML, CSS, and browser JavaScript; it has no member registration, accounts, API, or server side data storage.
 
-## What Changed
+## Preview
 
-- Cookie-based auth instead of storing JWTs in `localStorage`
-- Bootstrap admin is no longer hardcoded to `admin123`
-- Centralized request validation with `zod`
-- Backend package upgrades for `multer`, `nodemailer`, and `sqlite3`
-- Added backend smoke tests with `supertest`
-- Added `backend/.env.example` and a root `Dockerfile`
+Open `index.html` in a browser or host the project directory on any static web host.
 
-## Local Run
+## Update minified assets
 
-1. Install root tooling:
+After changing source CSS or JavaScript, run:
+
 ```bash
 npm install
+npm run build:assets
 ```
 
-2. Install backend dependencies:
-```bash
-cd backend
-npm install
-```
-
-3. Create `backend/.env` from `backend/.env.example`
-
-4. Set a strong `JWT_SECRET` and bootstrap admin credentials:
-```env
-JWT_SECRET=replace-with-a-long-random-secret-at-least-32-characters
-ADMIN_BOOTSTRAP_EMAIL=admin@example.com
-ADMIN_BOOTSTRAP_PASSWORD=replace-with-a-strong-admin-password
-```
-
-5. Start the app:
-```bash
-cd backend
-npm start
-```
-
-6. Open:
-- App: `http://localhost:3001`
-- Health: `http://localhost:3001/api/health`
-
-## Tests
-
-Run backend tests:
-```bash
-cd backend
-npm test
-```
-
-## Email Previews
-
-Render all email templates locally without configuring Brevo:
-```bash
-npm run preview:emails
-```
-
-Then open:
-- `backend/email-previews/index.html`
-
-That preview folder includes all current templates:
-- Contact confirmation to visitor
-- Contact notification to admin
-- Signup confirmation to member
-- Signup alert to admin
-- Automatic payment email after free trial
-- Admin alert when payment info is sent
-- Manual payment email from admin
-
-## Production Notes
-
-- The backend serves the frontend, so one Node service is enough
-- Auth cookie is `HttpOnly` and `SameSite=Lax`
-- Set `PUBLIC_APP_URL` and `FRONTEND_URL` to your deployed origin
-- For container deploys, the included [Dockerfile](./Dockerfile) runs the full app
-
-## Remaining Risks
-
-- `npm audit` is improved but may still report transitive Express 4 issues until a broader Express 5 migration is completed
-- SQLite is fine for small deployments, but PostgreSQL would be the better next step for higher concurrency and operational growth
+Registration takes place at the club. Visitors can try training free for two weeks. Contact details are listed on `contact.html`.

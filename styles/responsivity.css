@@ -196,10 +196,6 @@
     gap: 0.35rem;
   }
 
-  .admin-dashboard .container,
-  .admin-login .container {
-    padding: 0 var(--spacing-sm);
-  }
 }
 
 @media (max-width: 640px) {
@@ -276,8 +272,4 @@
     border-radius: 18px;
   }
 
-  .admin-dashboard .container,
-  .admin-login .container {
-    padding: 0 var(--spacing-xs);
-  }
 }
