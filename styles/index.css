@@ -194,16 +194,22 @@
 }
 
 .weekly-schedule-cards {
+  align-content: start;
+  align-items: start;
   display: grid;
   gap: 1.25rem;
+  grid-auto-rows: max-content;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .day-container {
+  align-self: start;
   background: #ffffff;
   border-radius: 22px;
   box-shadow: var(--shadow-soft);
+  height: fit-content;
   overflow: hidden;
+  width: 100%;
 }
 
 .day-header {
@@ -237,23 +243,23 @@
   width: 16px;
 }
 
-.session-card[data-filter="brottning-barn"] .session-icon {
+.session-card[data-filter="nyborjare"] .session-icon {
   background: #ef5a47;
 }
 
-.session-card[data-filter="brottning-vuxna"] .session-icon {
+.session-card[data-filter="mellangrupp"] .session-icon {
+  background: #d97706;
+}
+
+.session-card[data-filter="vuxna"] .session-icon {
   background: #b91c1c;
 }
 
-.session-card[data-filter="girls-only-7-13"] .session-icon {
+.session-card[data-filter="girls-only"] .session-icon {
   background: #e879f9;
 }
 
-.session-card[data-filter="girls-only-13"] .session-icon {
-  background: #a21caf;
-}
-
-.session-card[data-filter="wresfit"] .session-icon {
+.session-card.wresfit .session-icon {
   background: #d97706;
 }
 
