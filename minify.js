@@ -83,15 +83,15 @@ function generateMediaManifest() {
 
 function generateSitemap() {
   const sitemapPages = [
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/", priority: "1.0", changefreq: "weekly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/about.html", priority: "0.8", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/contact.html", priority: "0.8", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/brottning-goteborg.html", priority: "0.85", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/brottning-barn-goteborg.html", priority: "0.84", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/brottning-vuxna-goteborg.html", priority: "0.84", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/girls-only-goteborg.html", priority: "0.84", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/wresfit-goteborg.html", priority: "0.84", changefreq: "monthly" },
-    { loc: "https://rebazzzz.github.io/nylosesportcenter/kampsport-angered.html", priority: "0.84", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/", priority: "1.0", changefreq: "weekly" },
+    { loc: "https://nylosesportcenter.se/about.html", priority: "0.8", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/contact.html", priority: "0.8", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/brottning-goteborg.html", priority: "0.85", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/brottning-barn-goteborg.html", priority: "0.84", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/brottning-vuxna-goteborg.html", priority: "0.84", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/girls-only-goteborg.html", priority: "0.84", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/wresfit-goteborg.html", priority: "0.84", changefreq: "monthly" },
+    { loc: "https://nylosesportcenter.se/kampsport-angered.html", priority: "0.84", changefreq: "monthly" },
   ];
 
   const lastmod = new Date().toISOString().slice(0, 10);
@@ -106,7 +106,7 @@ function generateSitemap() {
 }
 
 function generateRobots() {
-  const robots = `User-agent: *\nAllow: /\nSitemap: https://rebazzzz.github.io/nylosesportcenter/sitemap.xml\n`;
+  const robots = `User-agent: *\nAllow: /\nSitemap: https://nylosesportcenter.se/sitemap.xml\n`;
   fs.writeFileSync("robots.txt", robots, "utf8");
   console.log("Generated robots.txt.");
 }
