@@ -351,6 +351,16 @@ footer {
   width: 42px;
 }
 
+.social-link--text {
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  height: auto;
+  padding: 0.65rem 0.9rem;
+  text-decoration: none;
+  width: auto;
+}
+
 .social-link:hover {
   background: var(--secondary);
   transform: translateY(-2px);
